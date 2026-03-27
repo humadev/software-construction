@@ -1,0 +1,13 @@
+{
+  "name": "linter-example",
+  "version": "1.0.0",
+  "description": "Contoh penggunaan linter untuk menjaga kualitas kode",
+  "main": "kalkulator-buruk.js",
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "devDependencies": {
+    "eslint": "^8.52.0"
+  }
+}
